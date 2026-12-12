@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:57:29.762018+00:00",
+  "updatedAt": "2026-12-12T02:57:26.182911+00:00",
   "market": "TWSE_TECH",
   "count": 471,
   "universeCount": 472,
@@ -17,286 +17,1368 @@
   "method": "TWSE technology stocks: end-of-day technical, valuation proxy and risk ranking",
   "stocks": [
     {
-      "symbol": "2353",
-      "name": "宏碁",
+      "symbol": "2412",
+      "name": "中華電",
       "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 28.25,
-      "change": 0.89,
+      "sector": "通信網路業",
+      "price": 168.5,
+      "change": -0.3,
+      "score": 64,
+      "signal": "觀察",
+      "logo": "中",
+      "dims": [
+        43,
+        93,
+        19,
+        76
+      ],
+      "pe": "30.9x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "19.8%",
+      "thesis": [
+        "出現長下引線",
+        "MACD 柱狀體由綠轉紅",
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 4/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 19.8%，近 70 日最大回撤約 -4.2%。",
+      "technical": {
+        "shadow": true,
+        "macd": true,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 8850417.0,
+      "volumeLots": 8850,
+      "dataDate": "2026-12-11",
+      "peRaw": 30.92,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2393",
+      "name": "億光",
+      "market": "TW",
+      "sector": "光電業",
+      "price": 60.8,
+      "change": -2.25,
       "score": 56,
       "signal": "中性",
-      "logo": "宏",
+      "logo": "億",
       "dims": [
+        62,
         61,
+        50,
+        36
+      ],
+      "pe": "12.4x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "46.4%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 3/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 46.4%，近 70 日最大回撤約 -18.7%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 1176176.0,
+      "volumeLots": 1176,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.38,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2316",
+      "name": "楠梓電",
+      "market": "TW",
+      "sector": "電子零組件業",
+      "price": 128.5,
+      "change": -4.81,
+      "score": 55,
+      "signal": "中性",
+      "logo": "楠",
+      "dims": [
+        69,
+        65,
+        57,
+        0
+      ],
+      "pe": "8.1x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "112.5%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 3/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 112.5%，近 70 日最大回撤約 -48.9%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 8180699.0,
+      "volumeLots": 8181,
+      "dataDate": "2026-12-11",
+      "peRaw": 8.14,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3023",
+      "name": "信邦",
+      "market": "TW",
+      "sector": "電子零組件業",
+      "price": 296.5,
+      "change": 0.0,
+      "score": 54,
+      "signal": "中性",
+      "logo": "信",
+      "dims": [
+        54,
+        68,
+        36,
+        36
+      ],
+      "pe": "21.0x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "39.5%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 3/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 39.5%，近 70 日最大回撤約 -27.8%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 1398014.0,
+      "volumeLots": 1398,
+      "dataDate": "2026-12-11",
+      "peRaw": 21.01,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3051",
+      "name": "力特",
+      "market": "TW",
+      "sector": "光電業",
+      "price": 23.9,
+      "change": -2.85,
+      "score": 54,
+      "signal": "中性",
+      "logo": "力",
+      "dims": [
+        62,
+        70,
+        50,
+        0
+      ],
+      "pe": "12.0x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "85.0%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 3/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 85.0%，近 70 日最大回撤約 -33.3%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 12009315.0,
+      "volumeLots": 12009,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.01,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "6743",
+      "name": "安普新",
+      "market": "TW",
+      "sector": "其他電子業",
+      "price": 35.3,
+      "change": 9.46,
+      "score": 51,
+      "signal": "中性",
+      "logo": "安",
+      "dims": [
+        52,
+        76,
+        37,
+        0
+      ],
+      "pe": "20.2x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "85.9%",
+      "thesis": [
+        "MACD 柱狀體由綠轉紅",
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 3/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 85.9%，近 70 日最大回撤約 -23.2%。",
+      "technical": {
+        "shadow": false,
+        "macd": true,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 3892835.0,
+      "volumeLots": 3893,
+      "dataDate": "2026-12-11",
+      "peRaw": 20.17,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3596",
+      "name": "智易",
+      "market": "TW",
+      "sector": "通信網路業",
+      "price": 141.0,
+      "change": -2.08,
+      "score": 58,
+      "signal": "中性",
+      "logo": "智",
+      "dims": [
+        64,
+        64,
+        52,
+        35
+      ],
+      "pe": "10.8x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "46.2%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 46.2%，近 70 日最大回撤約 -20.7%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": false
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 933068.0,
+      "volumeLots": 933,
+      "dataDate": "2026-12-11",
+      "peRaw": 10.81,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "7689",
+      "name": "大鵬科CLMX",
+      "market": "TW",
+      "sector": "通信網路業",
+      "price": 136.5,
+      "change": -2.85,
+      "score": 53,
+      "signal": "中性",
+      "logo": "大",
+      "dims": [
+        60,
+        70,
+        49,
+        0
+      ],
+      "pe": "12.6x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "77.2%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 77.2%，近 70 日最大回撤約 -42.4%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": false
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 48778.0,
+      "volumeLots": 49,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.63,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2474",
+      "name": "可成",
+      "market": "TW",
+      "sector": "其他電子業",
+      "price": 200.5,
+      "change": -1.23,
+      "score": 50,
+      "signal": "中性",
+      "logo": "可",
+      "dims": [
+        60,
+        44,
+        44,
+        56
+      ],
+      "pe": "15.7x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "30.8%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 30.8%，近 70 日最大回撤約 -14.1%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 1448058.0,
+      "volumeLots": 1448,
+      "dataDate": "2026-12-11",
+      "peRaw": 15.65,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2385",
+      "name": "群光",
+      "market": "TW",
+      "sector": "電子零組件業",
+      "price": 94.5,
+      "change": -0.53,
+      "score": 49,
+      "signal": "中性",
+      "logo": "群",
+      "dims": [
+        64,
+        44,
+        51,
+        28
+      ],
+      "pe": "11.6x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "51.0%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 51.0%，近 70 日最大回撤約 -23.2%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 1972189.0,
+      "volumeLots": 1972,
+      "dataDate": "2026-12-11",
+      "peRaw": 11.62,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "5258",
+      "name": "虹堡",
+      "market": "TW",
+      "sector": "電腦及週邊設備業",
+      "price": 47.2,
+      "change": 3.06,
+      "score": 48,
+      "signal": "中性",
+      "logo": "虹",
+      "dims": [
+        63,
+        50,
+        53,
+        10
+      ],
+      "pe": "10.3x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "65.0%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 65.0%，近 70 日最大回撤約 -27.2%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 1028536.0,
+      "volumeLots": 1029,
+      "dataDate": "2026-12-11",
+      "peRaw": 10.35,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "7823",
+      "name": "奧義賽博-KY創",
+      "market": "TW",
+      "sector": "數位雲端業",
+      "price": 82.2,
+      "change": 3.14,
+      "score": 48,
+      "signal": "中性",
+      "logo": "奧",
+      "dims": [
+        54,
+        65,
+        40,
+        0
+      ],
+      "pe": "—",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "88.7%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 88.7%，近 70 日最大回撤約 -25.1%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": false
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 788746.0,
+      "volumeLots": 789,
+      "dataDate": "2026-12-11",
+      "peRaw": 0.0,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3045",
+      "name": "台灣大",
+      "market": "TW",
+      "sector": "通信網路業",
+      "price": 128.0,
+      "change": 1.19,
+      "score": 47,
+      "signal": "中性",
+      "logo": "台",
+      "dims": [
+        52,
+        42,
+        32,
+        64
+      ],
+      "pe": "23.3x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "26.0%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 26.0%，近 70 日最大回撤約 -10.4%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 12860642.0,
+      "volumeLots": 12861,
+      "dataDate": "2026-12-11",
+      "peRaw": 23.27,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3005",
+      "name": "神基",
+      "market": "TW",
+      "sector": "電腦及週邊設備業",
+      "price": 102.5,
+      "change": -1.44,
+      "score": 45,
+      "signal": "中性",
+      "logo": "神",
+      "dims": [
+        63,
+        40,
+        50,
+        20
+      ],
+      "pe": "12.2x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "54.8%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 54.8%，近 70 日最大回撤約 -28.6%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 1441580.0,
+      "volumeLots": 1442,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.25,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "6909",
+      "name": "創控",
+      "market": "TW",
+      "sector": "半導體業",
+      "price": 39.2,
+      "change": -0.88,
+      "score": 43,
+      "signal": "中性",
+      "logo": "創",
+      "dims": [
+        48,
+        60,
+        32,
+        1
+      ],
+      "pe": "23.5x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "67.7%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 67.7%，近 70 日最大回撤約 -34.9%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": false
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d3": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 310745.0,
+      "volumeLots": 311,
+      "dataDate": "2026-12-11",
+      "peRaw": 23.47,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2374",
+      "name": "佳能",
+      "market": "TW",
+      "sector": "光電業",
+      "price": 51.5,
+      "change": -8.53,
+      "score": 42,
+      "signal": "中性",
+      "logo": "佳",
+      "dims": [
+        60,
+        42,
+        45,
+        0
+      ],
+      "pe": "15.2x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "95.4%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 95.4%，近 70 日最大回撤約 -39.9%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 20535001.0,
+      "volumeLots": 20535,
+      "dataDate": "2026-12-11",
+      "peRaw": 15.19,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2359",
+      "name": "所羅門",
+      "market": "TW",
+      "sector": "其他電子業",
+      "price": 102.0,
+      "change": 2.0,
+      "score": 41,
+      "signal": "中性",
+      "logo": "所",
+      "dims": [
+        58,
+        44,
+        42,
+        0
+      ],
+      "pe": "16.9x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "106.3%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 106.3%，近 70 日最大回撤約 -47.5%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 44961830.0,
+      "volumeLots": 44962,
+      "dataDate": "2026-12-11",
+      "peRaw": 16.89,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3034",
+      "name": "聯詠",
+      "market": "TW",
+      "sector": "半導體業",
+      "price": 429.5,
+      "change": -3.27,
+      "score": 40,
+      "signal": "中性",
+      "logo": "聯",
+      "dims": [
+        63,
+        24,
+        48,
+        31
+      ],
+      "pe": "13.2x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "42.9%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 42.9%，近 70 日最大回撤約 -30.5%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 1674702.0,
+      "volumeLots": 1675,
+      "dataDate": "2026-12-11",
+      "peRaw": 13.22,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2357",
+      "name": "華碩",
+      "market": "TW",
+      "sector": "電腦及週邊設備業",
+      "price": 750.0,
+      "change": -2.34,
+      "score": 40,
+      "signal": "中性",
+      "logo": "華",
+      "dims": [
+        68,
+        22,
+        55,
+        20
+      ],
+      "pe": "9.0x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "57.5%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 57.5%，近 70 日最大回撤約 -25.0%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 4235811.0,
+      "volumeLots": 4236,
+      "dataDate": "2026-12-11",
+      "peRaw": 9.0,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2462",
+      "name": "良得電",
+      "market": "TW",
+      "sector": "電子零組件業",
+      "price": 16.2,
+      "change": -1.82,
+      "score": 39,
+      "signal": "中性",
+      "logo": "良",
+      "dims": [
+        33,
         61,
+        12,
+        20
+      ],
+      "pe": "324.0x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "52.3%",
+      "thesis": [
+        "出現長下引線",
+        "收盤價站上 MA5、MA10、MA20",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 52.3%，近 70 日最大回撤約 -31.9%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": true,
+        "volume": false
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 87526.0,
+      "volumeLots": 88,
+      "dataDate": "2026-12-11",
+      "peRaw": 324.0,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "8105",
+      "name": "凌巨",
+      "market": "TW",
+      "sector": "光電業",
+      "price": 11.2,
+      "change": -1.32,
+      "score": 39,
+      "signal": "中性",
+      "logo": "凌",
+      "dims": [
+        58,
+        24,
         47,
-        41
+        37
       ],
       "pe": "14.0x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "41.6%",
+      "vol": "35.7%",
       "thesis": [
         "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
         "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
+        "技術條件通過 2/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 41.6%，近 70 日最大回撤約 -19.6%。",
+      "risk": "近 20 日年化波動約 35.7%，近 70 日最大回撤約 -31.5%。",
       "technical": {
         "shadow": true,
         "macd": false,
-        "mas": true,
+        "mas": false,
         "volume": true
       },
       "technicalWindows": {
         "d1": {
           "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         },
         "d3": {
           "shadow": false,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         },
         "d5": {
           "shadow": false,
           "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 4276031.0,
-      "volumeLots": 4276,
-      "dataDate": "2026-12-10",
-      "peRaw": 13.99,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3022",
-      "name": "威強電",
-      "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 78.7,
-      "change": 1.29,
-      "score": 55,
-      "signal": "中性",
-      "logo": "威",
-      "dims": [
-        65,
-        67,
-        54,
-        3
-      ],
-      "pe": "10.0x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "69.1%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 69.1%，近 70 日最大回撤約 -30.6%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 1725942.0,
-      "volumeLots": 1726,
-      "dataDate": "2026-12-10",
-      "peRaw": 10.04,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3013",
-      "name": "晟銘電",
-      "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 65.6,
-      "change": 2.5,
-      "score": 50,
-      "signal": "中性",
-      "logo": "晟",
-      "dims": [
-        63,
-        58,
-        51,
-        0
-      ],
-      "pe": "11.5x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "91.9%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 91.9%，近 70 日最大回撤約 -43.6%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": false
         }
       },
-      "volumeShares": 1070391.0,
-      "volumeLots": 1070,
-      "dataDate": "2026-12-10",
-      "peRaw": 11.47,
+      "volumeShares": 1368861.0,
+      "volumeLots": 1369,
+      "dataDate": "2026-12-11",
+      "peRaw": 14.0,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6166",
-      "name": "凌華",
+      "symbol": "4938",
+      "name": "和碩",
       "market": "TW",
       "sector": "電腦及週邊設備業",
-      "price": 101.0,
-      "change": 1.92,
-      "score": 50,
+      "price": 80.1,
+      "change": -3.61,
+      "score": 38,
       "signal": "中性",
-      "logo": "凌",
+      "logo": "和",
       "dims": [
-        56,
-        67,
-        41,
-        0
+        62,
+        24,
+        47,
+        18
       ],
-      "pe": "17.9x",
+      "pe": "14.0x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "87.4%",
+      "vol": "57.1%",
       "thesis": [
         "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
         "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
+        "技術條件通過 2/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 87.4%，近 70 日最大回撤約 -45.8%。",
+      "risk": "近 20 日年化波動約 57.1%，近 70 日最大回撤約 -27.7%。",
       "technical": {
         "shadow": true,
         "macd": false,
-        "mas": true,
+        "mas": false,
         "volume": true
       },
       "technicalWindows": {
         "d1": {
           "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         },
         "d3": {
           "shadow": false,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         },
         "d5": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         }
       },
-      "volumeShares": 2084819.0,
-      "volumeLots": 2085,
-      "dataDate": "2026-12-10",
-      "peRaw": 17.88,
+      "volumeShares": 8024805.0,
+      "volumeLots": 8025,
+      "dataDate": "2026-12-11",
+      "peRaw": 14.0,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6933",
-      "name": "AMAX-KY",
+      "symbol": "3047",
+      "name": "訊舟",
       "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 269.0,
-      "change": 7.82,
-      "score": 45,
+      "sector": "通信網路業",
+      "price": 12.55,
+      "change": -5.64,
+      "score": 37,
       "signal": "中性",
-      "logo": "A",
+      "logo": "訊",
       "dims": [
-        56,
-        56,
+        53,
+        39,
         40,
         0
       ],
-      "pe": "18.1x",
+      "pe": "—",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "108.9%",
+      "vol": "86.1%",
       "thesis": [
-        "出現長下引線",
         "收盤價站上 MA5、MA10、MA20",
         "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
+        "技術條件通過 2/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 108.9%，近 70 日最大回撤約 -49.8%。",
+      "risk": "近 20 日年化波動約 86.1%，近 70 日最大回撤約 -28.9%。",
       "technical": {
-        "shadow": true,
+        "shadow": false,
         "macd": false,
         "mas": true,
         "volume": true
       },
       "technicalWindows": {
         "d1": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
           "mas": true,
           "volume": true
@@ -305,7 +1387,7 @@
           "shadow": false,
           "macd": false,
           "mas": true,
-          "volume": false
+          "volume": true
         },
         "d5": {
           "shadow": false,
@@ -314,50 +1396,349 @@
           "volume": false
         }
       },
-      "volumeShares": 1655080.0,
-      "volumeLots": 1655,
-      "dataDate": "2026-12-10",
-      "peRaw": 18.07,
+      "volumeShares": 1293504.0,
+      "volumeLots": 1294,
+      "dataDate": "2026-12-11",
+      "peRaw": 0.0,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6834",
-      "name": "天二科技",
+      "symbol": "6669",
+      "name": "緯穎",
       "market": "TW",
-      "sector": "電子零組件業",
-      "price": 101.5,
-      "change": 3.26,
-      "score": 39,
+      "sector": "電腦及週邊設備業",
+      "price": 1400.0,
+      "change": -5.41,
+      "score": 36,
       "signal": "中性",
-      "logo": "天",
+      "logo": "緯",
       "dims": [
-        39,
-        63,
-        15,
+        65,
+        22,
+        50,
         0
       ],
-      "pe": "33.7x",
+      "pe": "12.3x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "110.6%",
+      "vol": "89.4%",
       "thesis": [
         "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
         "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
+        "技術條件通過 2/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 110.6%，近 70 日最大回撤約 -55.6%。",
+      "risk": "近 20 日年化波動約 89.4%，近 70 日最大回撤約 -83.0%。",
       "technical": {
         "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 3458017.0,
+      "volumeLots": 3458,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.35,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2421",
+      "name": "建準",
+      "market": "TW",
+      "sector": "電子零組件業",
+      "price": 118.5,
+      "change": -4.44,
+      "score": 36,
+      "signal": "中性",
+      "logo": "建",
+      "dims": [
+        63,
+        23,
+        51,
+        0
+      ],
+      "pe": "11.8x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "75.0%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 75.0%，近 70 日最大回撤約 -38.2%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": false
+        }
+      },
+      "volumeShares": 1091624.0,
+      "volumeLots": 1092,
+      "dataDate": "2026-12-11",
+      "peRaw": 11.84,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "8131",
+      "name": "福懋科",
+      "market": "TW",
+      "sector": "半導體業",
+      "price": 45.2,
+      "change": -3.32,
+      "score": 35,
+      "signal": "中性",
+      "logo": "福",
+      "dims": [
+        63,
+        21,
+        52,
+        0
+      ],
+      "pe": "11.1x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "88.7%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 88.7%，近 70 日最大回撤約 -40.1%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": false
+        }
+      },
+      "volumeShares": 1063730.0,
+      "volumeLots": 1064,
+      "dataDate": "2026-12-11",
+      "peRaw": 11.11,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2330",
+      "name": "台積電",
+      "market": "TW",
+      "sector": "半導體業",
+      "price": 2010.0,
+      "change": -4.74,
+      "score": 34,
+      "signal": "中性",
+      "logo": "台",
+      "dims": [
+        55,
+        22,
+        36,
+        22
+      ],
+      "pe": "20.5x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "56.8%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 56.8%，近 70 日最大回撤約 -22.6%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 39832879.0,
+      "volumeLots": 39833,
+      "dataDate": "2026-12-11",
+      "peRaw": 20.46,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "3029",
+      "name": "零壹",
+      "market": "TW",
+      "sector": "資訊服務業",
+      "price": 145.0,
+      "change": -3.33,
+      "score": 34,
+      "signal": "中性",
+      "logo": "零",
+      "dims": [
+        56,
+        29,
+        38,
+        0
+      ],
+      "pe": "19.4x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "82.4%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 82.4%，近 70 日最大回撤約 -22.5%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 8399228.0,
+      "volumeLots": 8399,
+      "dataDate": "2026-12-11",
+      "peRaw": 19.38,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "6614",
+      "name": "資拓宏宇",
+      "market": "TW",
+      "sector": "數位雲端業",
+      "price": 55.9,
+      "change": 9.82,
+      "score": 33,
+      "signal": "中性",
+      "logo": "資",
+      "dims": [
+        37,
+        50,
+        12,
+        0
+      ],
+      "pe": "38.5x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "113.7%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 113.7%，近 70 日最大回撤約 -18.6%。",
+      "technical": {
+        "shadow": false,
         "macd": false,
         "mas": true,
         "volume": true
       },
       "technicalWindows": {
         "d1": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
           "mas": true,
           "volume": true
@@ -375,10 +1756,370 @@
           "volume": true
         }
       },
-      "volumeShares": 5178183.0,
-      "volumeLots": 5178,
-      "dataDate": "2026-12-10",
-      "peRaw": 33.72,
+      "volumeShares": 8436735.0,
+      "volumeLots": 8437,
+      "dataDate": "2026-12-11",
+      "peRaw": 38.55,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "7765",
+      "name": "中華資安",
+      "market": "TW",
+      "sector": "數位雲端業",
+      "price": 416.0,
+      "change": -3.59,
+      "score": 33,
+      "signal": "中性",
+      "logo": "中",
+      "dims": [
+        38,
+        50,
+        12,
+        0
+      ],
+      "pe": "35.6x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "107.3%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 107.3%，近 70 日最大回撤約 -11.1%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        },
+        "d5": {
+          "shadow": true,
+          "macd": false,
+          "mas": true,
+          "volume": true
+        }
+      },
+      "volumeShares": 24804991.0,
+      "volumeLots": 24805,
+      "dataDate": "2026-12-11",
+      "peRaw": 35.59,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2314",
+      "name": "台揚",
+      "market": "TW",
+      "sector": "通信網路業",
+      "price": 1.8,
+      "change": -1.1,
+      "score": 30,
+      "signal": "中性",
+      "logo": "台",
+      "dims": [
+        52,
+        20,
+        40,
+        0
+      ],
+      "pe": "—",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "98.4%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 98.4%，近 70 日最大回撤約 -86.2%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 1187698.0,
+      "volumeLots": 1188,
+      "dataDate": "2026-12-11",
+      "peRaw": 0.0,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2352",
+      "name": "佳世達",
+      "market": "TW",
+      "sector": "電腦及週邊設備業",
+      "price": 25.55,
+      "change": -4.31,
+      "score": 28,
+      "signal": "中性",
+      "logo": "佳",
+      "dims": [
+        46,
+        24,
+        26,
+        7
+      ],
+      "pe": "26.6x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "65.9%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 65.9%，近 70 日最大回撤約 -30.2%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 3026794.0,
+      "volumeLots": 3027,
+      "dataDate": "2026-12-11",
+      "peRaw": 26.61,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "6282",
+      "name": "康舒",
+      "market": "TW",
+      "sector": "電子零組件業",
+      "price": 32.5,
+      "change": -3.99,
+      "score": 28,
+      "signal": "中性",
+      "logo": "康",
+      "dims": [
+        46,
+        25,
+        25,
+        0
+      ],
+      "pe": "27.5x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "95.7%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 95.7%，近 70 日最大回撤約 -41.8%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 6180783.0,
+      "volumeLots": 6181,
+      "dataDate": "2026-12-11",
+      "peRaw": 27.54,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "2468",
+      "name": "華經",
+      "market": "TW",
+      "sector": "資訊服務業",
+      "price": 70.7,
+      "change": -3.81,
+      "score": 23,
+      "signal": "中性",
+      "logo": "華",
+      "dims": [
+        38,
+        26,
+        12,
+        0
+      ],
+      "pe": "52.0x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "100.8%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 100.8%，近 70 日最大回撤約 -24.1%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 51221735.0,
+      "volumeLots": 51222,
+      "dataDate": "2026-12-11",
+      "peRaw": 51.99,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "6526",
+      "name": "達發",
+      "market": "TW",
+      "sector": "半導體業",
+      "price": 691.0,
+      "change": -5.34,
+      "score": 23,
+      "signal": "中性",
+      "logo": "達",
+      "dims": [
+        38,
+        24,
+        12,
+        0
+      ],
+      "pe": "36.0x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "99.5%",
+      "thesis": [
+        "出現長下引線",
+        "每日交易量 1000 張以上",
+        "技術條件通過 2/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 99.5%，近 70 日最大回撤約 -34.4%。",
+      "technical": {
+        "shadow": true,
+        "macd": false,
+        "mas": false,
+        "volume": true
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": true,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d3": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        },
+        "d5": {
+          "shadow": false,
+          "macd": false,
+          "mas": false,
+          "volume": true
+        }
+      },
+      "volumeShares": 1668521.0,
+      "volumeLots": 1669,
+      "dataDate": "2026-12-11",
+      "peRaw": 36.03,
       "pbRaw": null,
       "yieldRaw": null
     },
@@ -387,180 +2128,117 @@
       "name": "健策",
       "market": "TW",
       "sector": "電子零組件業",
-      "price": 5100.0,
-      "change": 9.91,
-      "score": 37,
+      "price": 4720.0,
+      "change": -7.45,
+      "score": 22,
       "signal": "中性",
       "logo": "健",
       "dims": [
         38,
-        59,
+        23,
         12,
         0
       ],
-      "pe": "93.4x",
+      "pe": "86.5x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "116.2%",
+      "vol": "118.0%",
       "thesis": [
         "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
         "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
+        "技術條件通過 2/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 116.2%，近 70 日最大回撤約 -48.9%。",
+      "risk": "近 20 日年化波動約 118.0%，近 70 日最大回撤約 -48.9%。",
       "technical": {
         "shadow": true,
         "macd": false,
-        "mas": true,
+        "mas": false,
         "volume": true
       },
       "technicalWindows": {
         "d1": {
           "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         },
         "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 1417050.0,
-      "volumeLots": 1417,
-      "dataDate": "2026-12-10",
-      "peRaw": 93.42,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2426",
-      "name": "鼎元",
-      "market": "TW",
-      "sector": "光電業",
-      "price": 65.6,
-      "change": 3.8,
-      "score": 35,
-      "signal": "中性",
-      "logo": "鼎",
-      "dims": [
-        37,
-        56,
-        12,
-        0
-      ],
-      "pe": "104.1x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "101.7%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 3/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 101.7%，近 70 日最大回撤約 -52.2%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
           "shadow": true,
           "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         },
         "d5": {
-          "shadow": false,
+          "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": true
         }
       },
-      "volumeShares": 5397493.0,
-      "volumeLots": 5397,
-      "dataDate": "2026-12-10",
-      "peRaw": 104.13,
+      "volumeShares": 2447724.0,
+      "volumeLots": 2448,
+      "dataDate": "2026-12-11",
+      "peRaw": 86.46,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6201",
-      "name": "亞弘電",
+      "symbol": "2433",
+      "name": "互盛電",
       "market": "TW",
       "sector": "其他電子業",
-      "price": 47.8,
-      "change": 6.22,
-      "score": 63,
-      "signal": "觀察",
-      "logo": "亞",
+      "price": 38.2,
+      "change": 0.0,
+      "score": 54,
+      "signal": "中性",
+      "logo": "互",
       "dims": [
         58,
-        73,
-        49,
-        59
+        43,
+        50,
+        77
       ],
       "pe": "12.6x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "32.8%",
+      "vol": "14.6%",
       "thesis": [
-        "MACD 柱狀體由綠轉紅",
         "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 32.8%，近 70 日最大回撤約 -8.3%。",
+      "risk": "近 20 日年化波動約 14.6%，近 70 日最大回撤約 -9.9%。",
       "technical": {
         "shadow": false,
-        "macd": true,
+        "macd": false,
         "mas": true,
         "volume": false
       },
       "technicalWindows": {
         "d1": {
           "shadow": false,
-          "macd": true,
+          "macd": false,
           "mas": true,
           "volume": false
         },
         "d3": {
           "shadow": false,
-          "macd": true,
+          "macd": false,
           "mas": true,
           "volume": false
         },
         "d5": {
           "shadow": false,
-          "macd": true,
+          "macd": false,
           "mas": true,
           "volume": false
         }
       },
-      "volumeShares": 82292.0,
-      "volumeLots": 82,
-      "dataDate": "2026-12-10",
-      "peRaw": 12.61,
+      "volumeShares": 58314.0,
+      "volumeLots": 58,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.57,
       "pbRaw": null,
       "yieldRaw": null
     },
@@ -571,12 +2249,12 @@
       "sector": "通信網路業",
       "price": 18.4,
       "change": 0.0,
-      "score": 61,
-      "signal": "觀察",
+      "score": 53,
+      "signal": "中性",
       "logo": "鋐",
       "dims": [
         52,
-        63,
+        43,
         40,
         94
       ],
@@ -586,20 +2264,19 @@
       "margin": "—",
       "vol": "2.9%",
       "thesis": [
-        "出現長下引線",
         "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
       "risk": "近 20 日年化波動約 2.9%，近 70 日最大回撤約 -3.1%。",
       "technical": {
-        "shadow": true,
+        "shadow": false,
         "macd": false,
         "mas": true,
         "volume": false
       },
       "technicalWindows": {
         "d1": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
           "mas": true,
           "volume": false
@@ -617,10 +2294,69 @@
           "volume": false
         }
       },
-      "volumeShares": 94628.0,
-      "volumeLots": 95,
-      "dataDate": "2026-12-10",
+      "volumeShares": 66002.0,
+      "volumeLots": 66,
+      "dataDate": "2026-12-11",
       "peRaw": 0.0,
+      "pbRaw": null,
+      "yieldRaw": null
+    },
+    {
+      "symbol": "6201",
+      "name": "亞弘電",
+      "market": "TW",
+      "sector": "其他電子業",
+      "price": 46.2,
+      "change": -3.35,
+      "score": 50,
+      "signal": "中性",
+      "logo": "亞",
+      "dims": [
+        59,
+        41,
+        50,
+        58
+      ],
+      "pe": "12.2x",
+      "growth": "—",
+      "roe": "—",
+      "margin": "—",
+      "vol": "34.1%",
+      "thesis": [
+        "收盤價站上 MA5、MA10、MA20",
+        "技術條件通過 1/4；資料日期 2026-12-11。"
+      ],
+      "risk": "近 20 日年化波動約 34.1%，近 70 日最大回撤約 -8.3%。",
+      "technical": {
+        "shadow": false,
+        "macd": false,
+        "mas": true,
+        "volume": false
+      },
+      "technicalWindows": {
+        "d1": {
+          "shadow": false,
+          "macd": false,
+          "mas": true,
+          "volume": false
+        },
+        "d3": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": false
+        },
+        "d5": {
+          "shadow": false,
+          "macd": true,
+          "mas": true,
+          "volume": false
+        }
+      },
+      "volumeShares": 47557.0,
+      "volumeLots": 48,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.19,
       "pbRaw": null,
       "yieldRaw": null
     },
@@ -630,13 +2366,13 @@
       "market": "TW",
       "sector": "其他電子業",
       "price": 57.7,
-      "change": 0.35,
-      "score": 57,
+      "change": 0.0,
+      "score": 49,
       "signal": "中性",
       "logo": "敦",
       "dims": [
         60,
-        61,
+        41,
         50,
         50
       ],
@@ -646,20 +2382,19 @@
       "margin": "—",
       "vol": "33.7%",
       "thesis": [
-        "出現長下引線",
         "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
       "risk": "近 20 日年化波動約 33.7%，近 70 日最大回撤約 -18.0%。",
       "technical": {
-        "shadow": true,
+        "shadow": false,
         "macd": false,
         "mas": true,
         "volume": false
       },
       "technicalWindows": {
         "d1": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
           "mas": true,
           "volume": false
@@ -677,49 +2412,48 @@
           "volume": false
         }
       },
-      "volumeShares": 89970.0,
-      "volumeLots": 90,
-      "dataDate": "2026-12-10",
+      "volumeShares": 188622.0,
+      "volumeLots": 189,
+      "dataDate": "2026-12-11",
       "peRaw": 12.02,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6579",
-      "name": "研揚",
+      "symbol": "6183",
+      "name": "關貿",
       "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 147.0,
-      "change": 0.68,
-      "score": 53,
+      "sector": "資訊服務業",
+      "price": 99.7,
+      "change": 9.92,
+      "score": 46,
       "signal": "中性",
-      "logo": "研",
+      "logo": "關",
       "dims": [
-        56,
-        66,
-        42,
-        20
+        50,
+        47,
+        36,
+        48
       ],
-      "pe": "17.3x",
+      "pe": "20.6x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "58.4%",
+      "vol": "43.4%",
       "thesis": [
-        "出現長下引線",
         "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 58.4%，近 70 日最大回撤約 -23.1%。",
+      "risk": "近 20 日年化波動約 43.4%，近 70 日最大回撤約 -8.4%。",
       "technical": {
-        "shadow": true,
+        "shadow": false,
         "macd": false,
         "mas": true,
         "volume": false
       },
       "technicalWindows": {
         "d1": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
           "mas": true,
           "volume": false
@@ -737,1990 +2471,246 @@
           "volume": false
         }
       },
-      "volumeShares": 229377.0,
-      "volumeLots": 229,
-      "dataDate": "2026-12-10",
-      "peRaw": 17.33,
+      "volumeShares": 911598.0,
+      "volumeLots": 912,
+      "dataDate": "2026-12-11",
+      "peRaw": 20.56,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6835",
-      "name": "圓裕",
-      "market": "TW",
-      "sector": "電子零組件業",
-      "price": 29.05,
-      "change": 3.01,
-      "score": 52,
-      "signal": "中性",
-      "logo": "圓",
-      "dims": [
-        51,
-        61,
-        40,
-        45
-      ],
-      "pe": "—",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "39.5%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 39.5%，近 70 日最大回撤約 -16.9%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": false
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 46031.0,
-      "volumeLots": 46,
-      "dataDate": "2026-12-10",
-      "peRaw": 0.0,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2474",
-      "name": "可成",
-      "market": "TW",
-      "sector": "其他電子業",
-      "price": 203.0,
-      "change": 2.27,
-      "score": 51,
-      "signal": "中性",
-      "logo": "可",
-      "dims": [
-        60,
-        46,
-        44,
-        54
-      ],
-      "pe": "15.8x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "33.0%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 33.0%，近 70 日最大回撤約 -14.1%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 1483379.0,
-      "volumeLots": 1483,
-      "dataDate": "2026-12-10",
-      "peRaw": 15.85,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3596",
-      "name": "智易",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 144.0,
-      "change": 4.35,
-      "score": 51,
-      "signal": "中性",
-      "logo": "智",
-      "dims": [
-        64,
-        46,
-        52,
-        36
-      ],
-      "pe": "11.0x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "45.4%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 45.4%，近 70 日最大回撤約 -20.7%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 1073285.0,
-      "volumeLots": 1073,
-      "dataDate": "2026-12-10",
-      "peRaw": 11.04,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3702",
-      "name": "大聯大",
+      "symbol": "6281",
+      "name": "全國電",
       "market": "TW",
       "sector": "電子通路業",
-      "price": 81.2,
-      "change": 3.84,
-      "score": 51,
-      "signal": "中性",
-      "logo": "大",
-      "dims": [
-        73,
-        40,
-        62,
-        23
-      ],
-      "pe": "5.2x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "44.5%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 44.5%，近 70 日最大回撤約 -38.4%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 11264230.0,
-      "volumeLots": 11264,
-      "dataDate": "2026-12-10",
-      "peRaw": 5.19,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3209",
-      "name": "全科",
-      "market": "TW",
-      "sector": "電子通路業",
-      "price": 46.9,
-      "change": 5.87,
-      "score": 49,
+      "price": 48.2,
+      "change": -0.62,
+      "score": 46,
       "signal": "中性",
       "logo": "全",
       "dims": [
-        68,
-        42,
         58,
-        24
-      ],
-      "pe": "7.3x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "61.1%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 61.1%，近 70 日最大回撤約 -15.2%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 1718950.0,
-      "volumeLots": 1719,
-      "dataDate": "2026-12-10",
-      "peRaw": 7.34,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "6863",
-      "name": "永道-KY",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 91.0,
-      "change": 1.79,
-      "score": 49,
-      "signal": "中性",
-      "logo": "永",
-      "dims": [
-        53,
-        62,
-        40,
-        17
-      ],
-      "pe": "18.4x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "62.6%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 62.6%，近 70 日最大回撤約 -22.2%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": false
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 75838.0,
-      "volumeLots": 76,
-      "dataDate": "2026-12-10",
-      "peRaw": 18.38,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2393",
-      "name": "億光",
-      "market": "TW",
-      "sector": "光電業",
-      "price": 62.2,
-      "change": 6.32,
-      "score": 48,
-      "signal": "中性",
-      "logo": "億",
-      "dims": [
-        61,
-        43,
+        27,
         49,
-        36
+        70
       ],
       "pe": "12.7x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "46.5%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 46.5%，近 70 日最大回撤約 -18.7%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 1906073.0,
-      "volumeLots": 1906,
-      "dataDate": "2026-12-10",
-      "peRaw": 12.67,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "5388",
-      "name": "中磊",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 71.9,
-      "change": 3.75,
-      "score": 48,
-      "signal": "中性",
-      "logo": "中",
-      "dims": [
-        61,
-        43,
-        48,
-        35
-      ],
-      "pe": "13.8x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "50.5%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 50.5%，近 70 日最大回撤約 -14.6%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 2556985.0,
-      "volumeLots": 2557,
-      "dataDate": "2026-12-10",
-      "peRaw": 13.75,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3045",
-      "name": "台灣大",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 126.5,
-      "change": -0.78,
-      "score": 47,
-      "signal": "中性",
-      "logo": "台",
-      "dims": [
-        52,
-        41,
-        32,
-        65
-      ],
-      "pe": "23.0x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "25.8%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 25.8%，近 70 日最大回撤約 -10.4%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": true,
-          "macd": true,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": true,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 5636528.0,
-      "volumeLots": 5637,
-      "dataDate": "2026-12-10",
-      "peRaw": 23.0,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2316",
-      "name": "楠梓電",
-      "market": "TW",
-      "sector": "電子零組件業",
-      "price": 135.0,
-      "change": 9.76,
-      "score": 47,
-      "signal": "中性",
-      "logo": "楠",
-      "dims": [
-        68,
-        46,
-        56,
-        0
-      ],
-      "pe": "8.6x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "111.3%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 111.3%，近 70 日最大回撤約 -48.9%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 1463239.0,
-      "volumeLots": 1463,
-      "dataDate": "2026-12-10",
-      "peRaw": 8.56,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2460",
-      "name": "建通",
-      "market": "TW",
-      "sector": "電子零組件業",
-      "price": 25.45,
-      "change": 1.39,
-      "score": 47,
-      "signal": "中性",
-      "logo": "建",
-      "dims": [
-        53,
-        62,
-        40,
-        0
-      ],
-      "pe": "—",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "86.0%",
+      "vol": "21.8%",
       "thesis": [
         "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 86.0%，近 70 日最大回撤約 -38.7%。",
+      "risk": "近 20 日年化波動約 21.8%，近 70 日最大回撤約 -8.9%。",
       "technical": {
         "shadow": true,
         "macd": false,
-        "mas": true,
+        "mas": false,
         "volume": false
       },
       "technicalWindows": {
         "d1": {
           "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 162197.0,
-      "volumeLots": 162,
-      "dataDate": "2026-12-10",
-      "peRaw": 0.0,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "6902",
-      "name": "GOGOLOOK",
-      "market": "TW",
-      "sector": "數位雲端業",
-      "price": 128.0,
-      "change": 0.79,
-      "score": 47,
-      "signal": "中性",
-      "logo": "G",
-      "dims": [
-        53,
-        64,
-        37,
-        0
-      ],
-      "pe": "20.4x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "97.9%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 97.9%，近 70 日最大回撤約 -48.8%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": false
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 288105.0,
-      "volumeLots": 288,
-      "dataDate": "2026-12-10",
-      "peRaw": 20.35,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3005",
-      "name": "神基",
-      "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 104.0,
-      "change": 4.0,
-      "score": 46,
-      "signal": "中性",
-      "logo": "神",
-      "dims": [
-        63,
-        42,
-        50,
-        18
-      ],
-      "pe": "12.4x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "55.9%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 55.9%，近 70 日最大回撤約 -28.6%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 3392207.0,
-      "volumeLots": 3392,
-      "dataDate": "2026-12-10",
-      "peRaw": 12.43,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3023",
-      "name": "信邦",
-      "market": "TW",
-      "sector": "電子零組件業",
-      "price": 296.5,
-      "change": 6.27,
-      "score": 46,
-      "signal": "中性",
-      "logo": "信",
-      "dims": [
-        54,
-        47,
-        36,
-        36
-      ],
-      "pe": "21.0x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "39.9%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 39.9%，近 70 日最大回撤約 -27.8%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 2477440.0,
-      "volumeLots": 2477,
-      "dataDate": "2026-12-10",
-      "peRaw": 21.01,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3051",
-      "name": "力特",
-      "market": "TW",
-      "sector": "光電業",
-      "price": 24.6,
-      "change": 2.71,
-      "score": 46,
-      "signal": "中性",
-      "logo": "力",
-      "dims": [
-        62,
-        50,
-        50,
-        0
-      ],
-      "pe": "12.4x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "83.9%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 83.9%，近 70 日最大回撤約 -33.3%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 17190983.0,
-      "volumeLots": 17191,
-      "dataDate": "2026-12-10",
-      "peRaw": 12.36,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3704",
-      "name": "合勤控",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 41.85,
-      "change": 5.15,
-      "score": 46,
-      "signal": "中性",
-      "logo": "合",
-      "dims": [
-        62,
-        50,
-        48,
-        0
-      ],
-      "pe": "13.4x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "82.5%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 82.5%，近 70 日最大回撤約 -25.3%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 17623254.0,
-      "volumeLots": 17623,
-      "dataDate": "2026-12-10",
-      "peRaw": 13.37,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "4961",
-      "name": "天鈺",
-      "market": "TW",
-      "sector": "半導體業",
-      "price": 183.5,
-      "change": 2.51,
-      "score": 46,
-      "signal": "中性",
-      "logo": "天",
-      "dims": [
-        57,
-        43,
-        42,
-        34
-      ],
-      "pe": "17.1x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "50.0%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 50.0%，近 70 日最大回撤約 -16.4%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 1103010.0,
-      "volumeLots": 1103,
-      "dataDate": "2026-12-10",
-      "peRaw": 17.07,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "6142",
-      "name": "友勁",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 7.34,
-      "change": 0.27,
-      "score": 46,
-      "signal": "中性",
-      "logo": "友",
-      "dims": [
-        52,
-        59,
-        40,
-        5
-      ],
-      "pe": "—",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "66.4%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 66.4%，近 70 日最大回撤約 -31.1%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": false
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 301341.0,
-      "volumeLots": 301,
-      "dataDate": "2026-12-10",
-      "peRaw": 0.0,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2412",
-      "name": "中華電",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 169.0,
-      "change": 1.2,
-      "score": 45,
-      "signal": "中性",
-      "logo": "中",
-      "dims": [
-        43,
-        44,
-        19,
-        75
-      ],
-      "pe": "31.0x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "20.6%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 20.6%，近 70 日最大回撤約 -4.2%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
         },
         "d3": {
           "shadow": true,
           "macd": false,
-          "mas": true,
-          "volume": true
+          "mas": false,
+          "volume": false
         },
         "d5": {
           "shadow": false,
           "macd": false,
-          "mas": true,
-          "volume": true
+          "mas": false,
+          "volume": false
         }
       },
-      "volumeShares": 9608246.0,
-      "volumeLots": 9608,
-      "dataDate": "2026-12-10",
-      "peRaw": 31.01,
+      "volumeShares": 39670.0,
+      "volumeLots": 40,
+      "dataDate": "2026-12-11",
+      "peRaw": 12.65,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "2471",
-      "name": "資通",
-      "market": "TW",
-      "sector": "資訊服務業",
-      "price": 80.0,
-      "change": 6.95,
-      "score": 45,
-      "signal": "中性",
-      "logo": "資",
-      "dims": [
-        61,
-        50,
-        44,
-        0
-      ],
-      "pe": "16.0x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "120.1%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 120.1%，近 70 日最大回撤約 -27.0%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 25123176.0,
-      "volumeLots": 25123,
-      "dataDate": "2026-12-10",
-      "peRaw": 16.0,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "8112",
-      "name": "至上",
+      "symbol": "3054",
+      "name": "立萬利",
       "market": "TW",
       "sector": "電子通路業",
-      "price": 76.8,
-      "change": 0.66,
+      "price": 58.8,
+      "change": -0.34,
       "score": 45,
       "signal": "中性",
-      "logo": "至",
-      "dims": [
-        73,
-        26,
-        63,
-        25
-      ],
-      "pe": "4.1x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "56.9%",
-      "thesis": [
-        "出現長下引線",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 56.9%，近 70 日最大回撤約 -19.5%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": false,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": false,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": false,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": false,
-          "volume": true
-        }
-      },
-      "volumeShares": 2435633.0,
-      "volumeLots": 2436,
-      "dataDate": "2026-12-10",
-      "peRaw": 4.12,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "3706",
-      "name": "神達",
-      "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 62.3,
-      "change": 0.81,
-      "score": 44,
-      "signal": "中性",
-      "logo": "神",
-      "dims": [
-        64,
-        41,
-        50,
-        5
-      ],
-      "pe": "12.2x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "61.9%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 61.9%，近 70 日最大回撤約 -37.1%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 7267835.0,
-      "volumeLots": 7268,
-      "dataDate": "2026-12-10",
-      "peRaw": 12.22,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "4916",
-      "name": "事欣科",
-      "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 116.0,
-      "change": 9.95,
-      "score": 44,
-      "signal": "中性",
-      "logo": "事",
-      "dims": [
-        62,
-        47,
-        45,
-        0
-      ],
-      "pe": "15.3x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "124.1%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 124.1%，近 70 日最大回撤約 -26.5%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 26858320.0,
-      "volumeLots": 26858,
-      "dataDate": "2026-12-10",
-      "peRaw": 15.26,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "6152",
-      "name": "百一",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 18.4,
-      "change": -0.27,
-      "score": 44,
-      "signal": "中性",
-      "logo": "百",
+      "logo": "立",
       "dims": [
         67,
-        39,
-        56,
-        0
+        27,
+        60,
+        35
       ],
-      "pe": "8.7x",
+      "pe": "6.5x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "98.0%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 98.0%，近 70 日最大回撤約 -34.3%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 5402809.0,
-      "volumeLots": 5403,
-      "dataDate": "2026-12-10",
-      "peRaw": 8.72,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "8101",
-      "name": "華冠",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 8.69,
-      "change": -2.03,
-      "score": 44,
-      "signal": "中性",
-      "logo": "華",
-      "dims": [
-        49,
-        59,
-        40,
-        0
-      ],
-      "pe": "—",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "68.6%",
+      "vol": "53.2%",
       "thesis": [
         "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 68.6%，近 70 日最大回撤約 -37.0%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": false
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": true,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 14403.0,
-      "volumeLots": 14,
-      "dataDate": "2026-12-10",
-      "peRaw": 0.0,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2385",
-      "name": "群光",
-      "market": "TW",
-      "sector": "電子零組件業",
-      "price": 95.0,
-      "change": 0.53,
-      "score": 43,
-      "signal": "中性",
-      "logo": "群",
-      "dims": [
-        64,
-        29,
-        51,
-        28
-      ],
-      "pe": "11.7x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "50.9%",
-      "thesis": [
-        "出現長下引線",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 50.9%，近 70 日最大回撤約 -23.2%。",
+      "risk": "近 20 日年化波動約 53.2%，近 70 日最大回撤約 -11.8%。",
       "technical": {
         "shadow": true,
         "macd": false,
         "mas": false,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": false,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": false,
-          "volume": true
-        },
-        "d5": {
-          "shadow": true,
-          "macd": false,
-          "mas": false,
-          "volume": true
-        }
-      },
-      "volumeShares": 1466999.0,
-      "volumeLots": 1467,
-      "dataDate": "2026-12-10",
-      "peRaw": 11.69,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2331",
-      "name": "精英",
-      "market": "TW",
-      "sector": "電腦及週邊設備業",
-      "price": 14.65,
-      "change": 2.45,
-      "score": 43,
-      "signal": "中性",
-      "logo": "精",
-      "dims": [
-        45,
-        60,
-        28,
-        8
-      ],
-      "pe": "25.7x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "63.9%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 63.9%，近 70 日最大回撤約 -31.4%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
         "volume": false
       },
       "technicalWindows": {
         "d1": {
           "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": false
         },
         "d3": {
-          "shadow": false,
+          "shadow": true,
           "macd": false,
-          "mas": true,
+          "mas": false,
           "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        }
-      },
-      "volumeShares": 686502.0,
-      "volumeLots": 687,
-      "dataDate": "2026-12-10",
-      "peRaw": 25.7,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2453",
-      "name": "凌群",
-      "market": "TW",
-      "sector": "資訊服務業",
-      "price": 65.1,
-      "change": 4.66,
-      "score": 43,
-      "signal": "中性",
-      "logo": "凌",
-      "dims": [
-        55,
-        47,
-        38,
-        16
-      ],
-      "pe": "19.6x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "69.1%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 69.1%，近 70 日最大回撤約 -14.1%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
         },
         "d5": {
           "shadow": true,
           "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 2653740.0,
-      "volumeLots": 2654,
-      "dataDate": "2026-12-10",
-      "peRaw": 19.61,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "4545",
-      "name": "銘鈺",
-      "market": "TW",
-      "sector": "電子零組件業",
-      "price": 34.4,
-      "change": 4.24,
-      "score": 43,
-      "signal": "中性",
-      "logo": "銘",
-      "dims": [
-        45,
-        58,
-        29,
-        11
-      ],
-      "pe": "24.8x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "67.9%",
-      "thesis": [
-        "出現長下引線",
-        "收盤價站上 MA5、MA10、MA20",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 67.9%，近 70 日最大回撤約 -22.0%。",
-      "technical": {
-        "shadow": true,
-        "macd": false,
-        "mas": true,
-        "volume": false
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": true,
-          "macd": false,
-          "mas": true,
-          "volume": false
-        },
-        "d3": {
-          "shadow": false,
-          "macd": true,
-          "mas": true,
-          "volume": false
-        },
-        "d5": {
-          "shadow": false,
-          "macd": true,
-          "mas": true,
+          "mas": false,
           "volume": false
         }
       },
-      "volumeShares": 102016.0,
-      "volumeLots": 102,
-      "dataDate": "2026-12-10",
-      "peRaw": 24.75,
+      "volumeShares": 160797.0,
+      "volumeLots": 161,
+      "dataDate": "2026-12-11",
+      "peRaw": 6.51,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "6285",
-      "name": "啟碁",
-      "market": "TW",
-      "sector": "通信網路業",
-      "price": 211.0,
-      "change": 6.84,
-      "score": 43,
-      "signal": "中性",
-      "logo": "啟",
-      "dims": [
-        59,
-        47,
-        41,
-        0
-      ],
-      "pe": "17.5x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "101.1%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 101.1%，近 70 日最大回撤約 -37.6%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 13729934.0,
-      "volumeLots": 13730,
-      "dataDate": "2026-12-10",
-      "peRaw": 17.47,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2374",
-      "name": "佳能",
-      "market": "TW",
-      "sector": "光電業",
-      "price": 56.3,
-      "change": 9.96,
-      "score": 42,
-      "signal": "中性",
-      "logo": "佳",
-      "dims": [
-        58,
-        46,
-        43,
-        0
-      ],
-      "pe": "16.6x",
-      "growth": "—",
-      "roe": "—",
-      "margin": "—",
-      "vol": "90.0%",
-      "thesis": [
-        "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
-      ],
-      "risk": "近 20 日年化波動約 90.0%，近 70 日最大回撤約 -39.9%。",
-      "technical": {
-        "shadow": false,
-        "macd": false,
-        "mas": true,
-        "volume": true
-      },
-      "technicalWindows": {
-        "d1": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d3": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        },
-        "d5": {
-          "shadow": false,
-          "macd": false,
-          "mas": true,
-          "volume": true
-        }
-      },
-      "volumeShares": 29268648.0,
-      "volumeLots": 29269,
-      "dataDate": "2026-12-10",
-      "peRaw": 16.61,
-      "pbRaw": null,
-      "yieldRaw": null
-    },
-    {
-      "symbol": "2495",
-      "name": "普安",
+      "symbol": "2364",
+      "name": "倫飛",
       "market": "TW",
       "sector": "電腦及週邊設備業",
-      "price": 28.7,
-      "change": 1.95,
-      "score": 42,
+      "price": 47.25,
+      "change": -3.28,
+      "score": 44,
       "signal": "中性",
-      "logo": "普",
+      "logo": "倫",
       "dims": [
-        59,
-        42,
-        46,
+        65,
+        40,
+        57,
         0
       ],
-      "pe": "14.4x",
+      "pe": "8.2x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
       "vol": "80.5%",
       "thesis": [
         "收盤價站上 MA5、MA10、MA20",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 80.5%，近 70 日最大回撤約 -39.9%。",
+      "risk": "近 20 日年化波動約 80.5%，近 70 日最大回撤約 -37.6%。",
       "technical": {
         "shadow": false,
         "macd": false,
         "mas": true,
-        "volume": true
+        "volume": false
       },
       "technicalWindows": {
         "d1": {
           "shadow": false,
           "macd": false,
           "mas": true,
-          "volume": true
+          "volume": false
         },
         "d3": {
           "shadow": false,
           "macd": false,
           "mas": true,
-          "volume": true
+          "volume": false
         },
         "d5": {
-          "shadow": true,
+          "shadow": false,
           "macd": false,
           "mas": true,
-          "volume": true
+          "volume": false
         }
       },
-      "volumeShares": 1063601.0,
-      "volumeLots": 1064,
-      "dataDate": "2026-12-10",
-      "peRaw": 14.42,
+      "volumeShares": 521460.0,
+      "volumeLots": 521,
+      "dataDate": "2026-12-11",
+      "peRaw": 8.2,
       "pbRaw": null,
       "yieldRaw": null
     },
     {
-      "symbol": "3033",
-      "name": "威健",
+      "symbol": "2432",
+      "name": "倚天酷碁-創",
       "market": "TW",
-      "sector": "電子通路業",
-      "price": 35.1,
-      "change": 1.45,
-      "score": 42,
+      "sector": "電腦及週邊設備業",
+      "price": 27.65,
+      "change": -1.6,
+      "score": 44,
       "signal": "中性",
-      "logo": "威",
+      "logo": "倚",
       "dims": [
-        69,
-        25,
         60,
-        19
+        27,
+        52,
+        51
       ],
-      "pe": "6.1x",
+      "pe": "10.8x",
       "growth": "—",
       "roe": "—",
       "margin": "—",
-      "vol": "57.9%",
+      "vol": "39.1%",
       "thesis": [
         "出現長下引線",
-        "每日交易量 1000 張以上",
-        "技術條件通過 2/4；資料日期 2026-12-10。"
+        "技術條件通過 1/4；資料日期 2026-12-11。"
       ],
-      "risk": "近 20 日年化波動約 57.9%，近 70 日最大回撤約 -24.7%。",
+      "risk": "近 20 日年化波動約 39.1%，近 70 日最大回撤約 -10.1%。",
       "technical": {
         "shadow": true,
         "macd": false,
         "mas": false,
-        "volume": true
+        "volume": false
       },
       "technicalWindows": {
         "d1": {
           "shadow": true,
           "macd": false,
           "mas": false,
-          "volume": true
+          "volume": false
         },
         "d3": {
           "shadow": false,
           "macd": false,
           "mas": false,
-          "volume": true
+          "volume": false
         },
         "d5": {
           "shadow": false,
           "macd": false,
           "mas": false,
-          "volume": true
+          "volume": false
         }
       },
-      "volumeShares": 1642737.0,
-      "volumeLots": 1643,
-      "dataDate": "2026-12-10",
-      "peRaw": 6.06,
+      "volumeShares": 28735.0,
+      "volumeLots": 29,
+      "dataDate": "2026-12-11",
+      "peRaw": 10.76,
       "pbRaw": null,
       "yieldRaw": null
     }
