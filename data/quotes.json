@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:54:53.963849+00:00",
+  "updatedAt": "2026-12-25T16:56:27.970801+00:00",
   "source": "GitHub Actions delayed market data with provider fallback",
   "quotes": [
     {
@@ -28,24 +28,24 @@
     },
     {
       "symbol": "AAPL",
-      "price": 344.73,
-      "change": 0.67,
+      "price": 345.67,
+      "change": 0.95,
       "currency": "USD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "NVDA",
-      "price": 142.515,
-      "change": 1.21,
+      "price": 141.83,
+      "change": 0.72,
       "currency": "USD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "MSFT",
-      "price": 464.4,
-      "change": 0.91,
+      "price": 466.63,
+      "change": 1.4,
       "currency": "USD",
       "marketState": null,
       "provider": "Yahoo"
@@ -56,39 +56,39 @@
       [
         "加權指數",
         "38,040.02",
-        -3.75,
+        2.06,
         "Yahoo"
       ],
       [
         "美元／台幣",
         "32.98",
-        -0.21,
+        0.0,
         "Yahoo"
       ]
     ],
     "US": [
       [
         "S&P 500",
-        "7,428.77",
-        0.68,
+        "7,430.93",
+        0.71,
         "Yahoo"
       ],
       [
         "NASDAQ",
-        "25,223.80",
-        0.78,
+        "25,187.15",
+        0.63,
         "Yahoo"
       ],
       [
         "Dow Jones",
-        "50,485.72",
-        0.76,
+        "50,539.15",
+        0.86,
         "Yahoo"
       ],
       [
         "VIX",
-        "15.00",
-        -4.34,
+        "14.82",
+        0.0,
         "Yahoo"
       ]
     ]
