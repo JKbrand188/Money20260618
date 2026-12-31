@@ -1,51 +1,51 @@
 {
-  "updatedAt": "2026-12-30T20:24:24.707102+00:00",
+  "updatedAt": "2026-12-31T17:36:34.280351+00:00",
   "source": "GitHub Actions delayed market data with provider fallback",
   "quotes": [
     {
       "symbol": "2330",
-      "price": 2175.0,
-      "change": 1.64,
+      "price": 2150.0,
+      "change": -1.15,
       "currency": "TWD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "2454",
-      "price": 3720.0,
-      "change": 1.22,
+      "price": 3740.0,
+      "change": 0.54,
       "currency": "TWD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "2881",
-      "price": 128.0,
-      "change": 1.19,
+      "price": 127.0,
+      "change": -0.78,
       "currency": "TWD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "AAPL",
-      "price": 339.235,
-      "change": -1.21,
+      "price": 335.97,
+      "change": -1.18,
       "currency": "USD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "NVDA",
-      "price": 136.325,
-      "change": -2.7,
+      "price": 134.275,
+      "change": -1.75,
       "currency": "USD",
       "marketState": null,
       "provider": "Yahoo"
     },
     {
       "symbol": "MSFT",
-      "price": 460.52,
-      "change": -0.29,
+      "price": 453.68,
+      "change": -1.84,
       "currency": "USD",
       "marketState": null,
       "provider": "Yahoo"
@@ -55,40 +55,40 @@
     "TW": [
       [
         "加權指數",
-        "39,075.91",
-        3.18,
+        "38,835.27",
+        0.16,
         "Yahoo"
       ],
       [
         "美元／台幣",
-        "33.05",
-        0.15,
+        "33.13",
+        0.23,
         "Yahoo"
       ]
     ],
     "US": [
       [
         "S&P 500",
-        "7,321.99",
-        -0.97,
+        "7,230.38",
+        -1.38,
         "Yahoo"
       ],
       [
         "NASDAQ",
-        "24,681.38",
-        -1.02,
+        "24,329.76",
+        -1.62,
         "Yahoo"
       ],
       [
         "Dow Jones",
-        "49,945.99",
-        -1.01,
+        "49,318.94",
+        -1.29,
         "Yahoo"
       ],
       [
         "VIX",
-        "17.51",
-        12.6,
+        "18.75",
+        11.47,
         "Yahoo"
       ]
     ]
